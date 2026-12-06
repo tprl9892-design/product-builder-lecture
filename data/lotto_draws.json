@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T10:40:47.763Z",
+  "updatedAt": "2026-12-06T10:20:50.621Z",
   "source": "smok95.github.io/lotto/results/all.json",
   "draws": [
     {
@@ -16277,6 +16277,19 @@
         44
       ],
       "bonus": 43
+    },
+    {
+      "round": 1253,
+      "date": "2026-12-05",
+      "nums": [
+        6,
+        12,
+        16,
+        20,
+        32,
+        41
+      ],
+      "bonus": 18
     }
   ]
 }
