@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T08:25:53.118Z",
+  "updatedAt": "2026-12-18T08:13:25.281Z",
   "format": "powerball-5+1",
   "formatStart": "2015-10-07",
   "source": "data.ny.gov/d/d6yy-54nr",
@@ -15909,6 +15909,17 @@
         56
       ],
       "power": 11
+    },
+    {
+      "date": "2026-12-16",
+      "white": [
+        1,
+        12,
+        15,
+        28,
+        67
+      ],
+      "power": 16
     }
   ]
 }
